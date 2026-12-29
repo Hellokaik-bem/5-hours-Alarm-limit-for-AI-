@@ -24,11 +24,10 @@ jobs:
           gradle-version: "8.7"
 
       - name: Build Debug APK
-        working-directory: FiveHourLimitAlarm-Android
         run: gradle assembleDebug --stacktrace
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: FiveHourLimitAlarm-APK
-          path: FiveHourLimitAlarm-Android/app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/app-debug.apk
